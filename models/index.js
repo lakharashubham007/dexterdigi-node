@@ -1,0 +1,33 @@
+module.exports.User = require("./user.model").User;
+module.exports.Admins = require("./admins.model").Admins;
+module.exports.adminRoles = require("./admin_roles.model").adminRoles;
+module.exports.SideBarMenu = require("./sidebarmenu.model").SideBarMenu;
+module.exports.Project = require("./projects.model").Project;
+module.exports.Prices = require("./price.model").Prices;
+module.exports.Service = require("./services.model").Service;
+module.exports.ServiceCategory = require("./service_category.model").ServiceCategory;
+// module.exports.Blog = require("./blogs.model.js").Blog;
+module.exports.Testimonial = require("./testimonials.model").Testimonial;
+module.exports.BlogCategory = require("./blogs_category.model").BlogCategory;
+module.exports.Permission = require("./permission.model").Permission;
+module.exports.Team = require("./team.model").Team;
+module.exports.Task = require("./task.model").Task;
+module.exports.HeroSection = require('./herosection.model').HeroSection
+module.exports.SocialMediaSection = require('./social_media.model').SocialMediaSection
+module.exports.Blog = require('./blog_section.model').Blog
+module.exports.News = require('./news_section.model').News
+module.exports.Hiring = require('./Employee_hiring.model').Hiring
+module.exports.JobApplication = require('./jobApplication_model').JobApplication
+module.exports.TermsAndConditions = require('./teamsAndCondition.model').TermsAndConditions
+module.exports.PrivacyPolicy = require('./privacyPolicy.model').PrivacyPolicy
+module.exports.Attendance = require('./attendance.model').Attendance
+module.exports.Department = require('./department.model').Department
+module.exports.Designation = require('./designation.model').Designation
+module.exports.Shift = require('./Shift.model').Shift
+module.exports.ShiftChangeRequest = require('./ShiftChangeRequest.model').ShiftChangeRequest
+module.exports.Notification = require('./notification.model').Notification
+module.exports.Holiday = require('./holiday.model').Holiday;
+module.exports.Leave = require('./leave.model').Leave;
+module.exports.Log = require("./log.model").Log;
+
+
